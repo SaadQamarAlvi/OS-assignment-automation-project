@@ -1,0 +1,3 @@
+1. Explain the difference between a process and a thread in modern operating systems.
+2. What is a Mutex lock, and how does it prevent race conditions in critical sections?
+3. Explain virtual memory and demand paging.

@@ -1,0 +1,38 @@
+Q1: Install and Verify Python (python --version)
+Screenshot:
+
+
+Q2: Create Dedicated Project Folder (mkdir my_django_lab & cd my_django_lab)
+Screenshot:
+
+
+Q3: Create and Activate Virtual Environment ((.venv) active in terminal)
+Screenshot:
+
+
+Q4: Upgrade pip and Install Django (python -m django --version)
+Screenshot:
+
+
+Q5: Generate Django Project Skeleton (django-admin startproject core . & folder structure)
+Screenshot:
+
+
+Q6: Initialize the Database (python manage.py migrate & db.sqlite3 created)
+Screenshot:
+
+
+Q7: Create an Admin Superuser Account (python manage.py createsuperuser)
+Screenshot:
+
+
+Q8: Start Development Server and Verify Welcome Page (http://127.0.0.1:8000/)
+Screenshot:
+
+
+Q9: Verify Admin Dashboard Login (http://127.0.0.1:8000/admin/)
+Screenshot:
+
+
+Q10: Save Your Dependencies (pip freeze > requirements.txt)
+Screenshot:

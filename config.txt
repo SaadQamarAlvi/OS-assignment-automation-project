@@ -1,0 +1,25 @@
+# ============================================================
+# MULTI-USER & OS AUTOMATION ENGINE CONFIGURATION (config.txt)
+# ============================================================
+
+# 1. UNIVERSITY & STUDENT PROFILE (Customizable for any student)
+UNIVERSITY_NAME=International Islamic University, Islamabad
+DEPARTMENT=Department of Information Technology
+LOGO_PATH=
+STUDENT_NAME=Saad Qamar Alvi
+REG_NO=005027/BSIT/F24
+SEMESTER=5th Semester
+INSTRUCTOR_NAME=Course Instructor
+
+# 2. AI ENGINE CONFIGURATION (Ollama, Gemini, or Auto)
+AI_PROVIDER=Ollama
+GEMINI_API_KEY="paste your key here"
+GEMINI_MODEL=gemini-2.5-flash
+OLLAMA_URL=http://127.0.0.1:11434/api/generate
+OLLAMA_MODEL=qwen3.5:4b
+ANSWER_STYLE=Standard
+
+# 3. OPERATING SYSTEMS & CONCURRENCY SETTINGS
+MAX_PARALLEL_JOBS=2
+ENABLE_MUTEX_LOCK=True
+OUTPUT_FORMAT=docx
