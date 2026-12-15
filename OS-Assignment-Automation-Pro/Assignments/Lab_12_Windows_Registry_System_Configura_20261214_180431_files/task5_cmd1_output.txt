@@ -1,0 +1,20 @@
+﻿
+
+OneDrive                                                 : "C:\Program Files\Microsoft OneDrive\OneDrive.exe" 
+                                                           /background
+Discord                                                  : "C:\Users\lenovo\AppData\Local\Discord\Discord.exe" 
+                                                           --processStart Discord.exe --process-start-args 
+                                                           "--start-inactive"
+Proton VPN                                               : C:\Program Files\Proton\VPN\ProtonVPN.Launcher.exe "----ms-pr
+                                                           otocol:ms-encodedlaunch:App?ContractId=Windows.StartupTask&Ta
+                                                           skId=Proton%20VPN"
+MicrosoftEdgeAutoLaunch_B8188322885C6DD24FAC5C8FE26E079B : "C:\Program Files 
+                                                           (x86)\Microsoft\Edge\Application\msedge.exe" 
+                                                           --no-startup-window --win-session-start
+PSPath                                                   : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Softwar
+                                                           e\Microsoft\Windows\CurrentVersion\Run
+PSParentPath                                             : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Softwar
+                                                           e\Microsoft\Windows\CurrentVersion
+PSChildName                                              : Run
+PSDrive                                                  : HKCU
+PSProvider                                               : Microsoft.PowerShell.Core\Registry

@@ -19,3 +19,64 @@
 [2026-12-09 11:23:11] [PID:14300] [OS] Starting assignment generation for 'lab manual b1 screenshot checklist' [Mode: Manual-Blank | Format: docx]
 [2026-12-09 11:23:11] [PID:14300] [OS] Spawning child process (python.exe) to render docx document...
 [2026-12-09 11:23:14] [PID:14300] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\lab_manual_b1_screenshot_checklist_20261209_112311.docx
+[2026-12-14 14:36:52] [PID:11384] [INFO] Selected AI Provider for run: Auto
+[2026-12-14 14:36:58] [PID:11384] [OS] Starting assignment generation for 'Information Security' [Mode: Parallel-Jobs | Format: docx]
+[2026-12-14 14:36:58] [PID:11384] [OS] Dispatching 2 questions across worker pool (MaxConcurrency = 2, Provider = Auto)...
+[2026-12-14 14:37:00] [PID:11384] [OS] Spawned Background Worker Job #1 for Q1
+[2026-12-14 14:37:00] [PID:11384] [OS] Spawned Background Worker Job #3 for Q2
+[2026-12-14 14:37:07] [PID:11384] [OK] Worker Job #1 (Child PID:11772) completed Q1.
+[2026-12-14 14:37:07] [PID:11384] [OK] Worker Job #3 (Child PID:7804) completed Q2.
+[2026-12-14 14:37:08] [PID:11384] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 14:37:10] [PID:11384] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\Information_Security_20261214_143708.docx
+[2026-12-14 14:38:52] [PID:11384] [INFO] Selected AI Provider for run: Ollama
+[2026-12-14 14:39:09] [PID:11384] [OS] Starting assignment generation for 'Operating Systems' [Mode: Parallel-Jobs | Format: docx]
+[2026-12-14 14:39:09] [PID:11384] [OS] Dispatching 3 questions across worker pool (MaxConcurrency = 2, Provider = Ollama)...
+[2026-12-14 14:39:10] [PID:11384] [OS] Spawned Background Worker Job #5 for Q1
+[2026-12-14 14:39:10] [PID:11384] [OS] Spawned Background Worker Job #7 for Q2
+[2026-12-14 14:40:32] [PID:11384] [OS] Spawned Background Worker Job #9 for Q3
+[2026-12-14 14:42:00] [PID:11384] [OK] Worker Job #5 (Child PID:1640) completed Q1.
+[2026-12-14 14:42:00] [PID:11384] [OK] Worker Job #7 (Child PID:7224) completed Q2.
+[2026-12-14 14:42:00] [PID:11384] [OK] Worker Job #9 (Child PID:6240) completed Q3.
+[2026-12-14 14:42:00] [PID:11384] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 14:42:02] [PID:11384] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\Operating_Systems_20261214_144200.docx
+[2026-12-14 14:42:40] [PID:11384] [OK] Updated multi-user configuration and logo settings in config.txt
+[2026-12-14 14:43:15] [PID:11384] [OK] Updated multi-user configuration and logo settings in config.txt
+[2026-12-14 14:44:25] [PID:11384] [INFO] Session terminated cleanly by user.
+[2026-12-14 17:30:14] [PID:7172] [INFO] Selected AI Provider for run: Gemini
+[2026-12-14 17:30:18] [PID:7172] [OS] Starting assignment generation for 'Mid Exam - OS Lab' [Mode: Parallel-Jobs | Format: docx]
+[2026-12-14 17:30:18] [PID:7172] [OS] Spawning child Python I/O parser process for .docx file...
+[2026-12-14 17:30:20] [PID:7172] [OS] Dispatching 1 questions across worker pool (MaxConcurrency = 2, Provider = Gemini)...
+[2026-12-14 17:30:21] [PID:7172] [OS] Spawned Background Worker Job #1 for Q1
+[2026-12-14 17:30:24] [PID:7172] [OK] Worker Job #1 (Child PID:8488) completed Q1.
+[2026-12-14 17:30:24] [PID:7172] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 17:30:26] [PID:7172] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\Mid_Exam_-_OS_Lab_20261214_173024.docx
+[2026-12-14 17:32:57] [PID:7172] [INFO] Selected AI Provider for run: Auto
+[2026-12-14 17:32:59] [PID:7172] [OS] Starting assignment generation for 'Mid Exam - OS Lab' [Mode: Parallel-Jobs | Format: docx]
+[2026-12-14 17:32:59] [PID:7172] [OS] Spawning child Python I/O parser process for .docx file...
+[2026-12-14 17:32:59] [PID:7172] [OS] Dispatching 1 questions across worker pool (MaxConcurrency = 2, Provider = Auto)...
+[2026-12-14 17:32:59] [PID:7172] [OS] Spawned Background Worker Job #3 for Q1
+[2026-12-14 17:33:02] [PID:7172] [OK] Worker Job #3 (Child PID:13008) completed Q1.
+[2026-12-14 17:33:02] [PID:7172] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 17:33:03] [PID:7172] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\Mid_Exam_-_OS_Lab_20261214_173302.docx
+[2026-12-14 17:34:13] [PID:7172] [INFO] Selected AI Provider for run: Auto
+[2026-12-14 17:34:14] [PID:7172] [OS] Starting assignment generation for 'Information Security' [Mode: Parallel-Jobs | Format: docx]
+[2026-12-14 17:34:14] [PID:7172] [OS] Dispatching 2 questions across worker pool (MaxConcurrency = 2, Provider = Auto)...
+[2026-12-14 17:34:15] [PID:7172] [OS] Spawned Background Worker Job #5 for Q1
+[2026-12-14 17:34:15] [PID:7172] [OS] Spawned Background Worker Job #7 for Q2
+[2026-12-14 17:34:21] [PID:7172] [OK] Worker Job #5 (Child PID:5244) completed Q1.
+[2026-12-14 17:34:21] [PID:7172] [OK] Worker Job #7 (Child PID:7264) completed Q2.
+[2026-12-14 17:34:21] [PID:7172] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 17:34:22] [PID:7172] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\Information_Security_20261214_173421.docx
+[2026-12-14 17:38:26] [PID:7172] [INFO] Selected AI Provider for run: Ollama
+[2026-12-14 17:38:28] [PID:7172] [OS] Starting assignment generation for 'Mid Exam - OS Lab' [Mode: Parallel-Jobs | Format: docx]
+[2026-12-14 17:38:28] [PID:7172] [OS] Spawning child Python I/O parser process for .docx file...
+[2026-12-14 17:38:28] [PID:7172] [OS] Dispatching 1 questions across worker pool (MaxConcurrency = 2, Provider = Ollama)...
+[2026-12-14 17:38:28] [PID:7172] [OS] Spawned Background Worker Job #9 for Q1
+[2026-12-14 17:40:02] [PID:7172] [OK] Worker Job #9 (Child PID:11136) completed Q1.
+[2026-12-14 17:40:02] [PID:7172] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 17:40:04] [PID:7172] [OK] Completed: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-Complete\OS-Assignment-Automation-Pro\Assignments\Mid_Exam_-_OS_Lab_20261214_174002.docx
+[2026-12-14 17:42:33] [PID:7172] [INFO] Selected AI Provider for run: Gemini
+[2026-12-14 17:42:38] [PID:7172] [OS] Starting assignment generation for 'Information Security' [Mode: Sequential | Format: pdf]
+[2026-12-14 17:42:38] [PID:7172] [INFO] Sequential query [1/2]: What is the CIA triad in information security, and why is each component critical?
+[2026-12-14 17:42:43] [PID:7172] [INFO] Sequential query [2/2]: Compare symmetric and asymmetric encryption with real-world examples.
+[2026-12-14 17:42:46] [PID:7172] [OS] Spawning child process (python.exe) to render pdf document...

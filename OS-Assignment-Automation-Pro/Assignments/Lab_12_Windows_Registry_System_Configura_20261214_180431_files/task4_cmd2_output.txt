@@ -1,0 +1,33 @@
+﻿
+DisplayName                                                   
+-----------                                                   
+ClipShlip 1.4.0                                               
+7-Zip 26.06 (x64)                                             
+                                                              
+Git                                                           
+                                                              
+Microsoft 365 - en-us                                         
+Photos                                                        
+Microsoft OneDrive                                            
+Microsoft Office Professional Plus 2024 - en-us               
+Proton VPN                                                    
+VLC media player                                              
+                                                              
+WinRAR 5.80 (64-bit)                                          
+Python 3.12.10 Executables (64-bit)                           
+Python 3.12.10 Test Suite (64-bit)                            
+Python 3.12.10 Documentation (64-bit)                         
+Microsoft Windows Application Compatibility Fix Database      
+Python 3.12.10 Add to Path (64-bit)                           
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
+Python 3.12.10 Tcl/Tk Support (64-bit)                        
+Node.js                                                       
+Office 16 Click-to-Run Extensibility Component                
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247   
+Google Chrome                                                 
+Python 3.12.10 Core Interpreter (64-bit)                      
+Python 3.12.10 pip Bootstrap (64-bit)                         
+Oracle VirtualBox 7.2.22                                      
+Python 3.12.10 Standard Library (64-bit)                      
+Python 3.12.10 Development Libraries (64-bit)                 
+Dolby Audio X2 Windows API SDK

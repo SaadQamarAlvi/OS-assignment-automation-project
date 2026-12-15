@@ -1,0 +1,51 @@
+﻿
+
+BlockSendInputResets       : 0
+CaretTimeout               : 5000
+CaretWidth                 : 1
+ClickLockTime              : 1200
+CoolSwitchColumns          : 7
+CoolSwitchRows             : 3
+CursorBlinkRate            : 530
+DockMoving                 : 1
+DragFromMaximize           : 1
+DragFullWindows            : 1
+DragHeight                 : 4
+DragWidth                  : 4
+FocusBorderHeight          : 1
+FocusBorderWidth           : 1
+FontSmoothing              : 2
+FontSmoothingGamma         : 0
+FontSmoothingOrientation   : 1
+FontSmoothingType          : 2
+ForegroundFlashCount       : 7
+ForegroundLockTimeout      : 200000
+LeftOverlapChars           : 3
+MenuShowDelay              : 400
+MouseWheelRouting          : 2
+PaintDesktopVersion        : 0
+RightOverlapChars          : 3
+ScreenSaveActive           : 1
+SnapSizing                 : 1
+TileWallpaper              : 0
+WallPaper                  : C:\Windows\Web\Wallpaper\ThemeB\img24.jpg
+WallpaperOriginX           : 0
+WallpaperOriginY           : 0
+WallpaperStyle             : 10
+WheelScrollChars           : 3
+WheelScrollLines           : 3
+WindowArrangementActive    : 1
+Win8DpiScaling             : 0
+DpiScalingVer              : 4096
+UserPreferencesMask        : {158, 30, 7, 128...}
+MaxVirtualDesktopDimension : 1366
+MaxMonitorDimension        : 1366
+TranscodedImageCount       : 1
+LastUpdated                : 4294967295
+TranscodedImageCache       : {122, 195, 1, 0...}
+Pattern Upgrade            : TRUE
+PSPath                     : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Control Panel\Desktop
+PSParentPath               : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Control Panel
+PSChildName                : Desktop
+PSDrive                    : HKCU
+PSProvider                 : Microsoft.PowerShell.Core\Registry

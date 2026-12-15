@@ -1,0 +1,41 @@
+﻿
+
+SystemRoot                : C:\Windows
+BaseBuildRevisionNumber   : 1
+BuildBranch               : ge_release
+BuildGUID                 : ffffffff-ffff-ffff-ffff-ffffffffffff
+BuildLab                  : 26100.ge_release.240331-1435
+BuildLabEx                : 26100.1.amd64fre.ge_release.240331-1435
+CompositionEditionID      : Enterprise
+CurrentBuild              : 26100
+CurrentBuildNumber        : 26100
+CurrentMajorVersionNumber : 10
+CurrentMinorVersionNumber : 0
+CurrentType               : Multiprocessor Free
+CurrentVersion            : 6.3
+DisplayVersion            : 24H2
+EditionID                 : Professional
+EditionSubManufacturer    : 
+EditionSubstring          : 
+EditionSubVersion         : 
+InstallationType          : Client
+InstallDate               : 1792705058
+LCUVer                    : 10.0.26100.9711
+ProductName               : Windows 10 Pro
+ReleaseId                 : 2009
+SoftwareType              : System
+UBR                       : 9711
+PathName                  : C:\Windows
+PendingInstall            : 0
+ProductId                 : 00330-80000-00000-AA479
+DigitalProductId          : {164, 0, 0, 0...}
+DigitalProductId4         : {248, 4, 0, 0...}
+RegisteredOwner           : lenovo
+RegisteredOrganization    : 
+InstallTime               : 134371786581001596
+PSPath                    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows 
+                            NT\CurrentVersion
+PSParentPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT
+PSChildName               : CurrentVersion
+PSDrive                   : HKLM
+PSProvider                : Microsoft.PowerShell.Core\Registry

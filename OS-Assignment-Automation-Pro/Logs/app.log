@@ -1,0 +1,59 @@
+﻿[2026-12-14 18:04:31] [PID:8556] [OS] Spawning child Python process to read the lab manual...
+[2026-12-14 18:04:54] [PID:8556] [OS] Lab mode started: 'Lab 12: Windows Registry & System Configuration Management' (8 tasks). Evidence folder: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-v2\OS-Assignment-Automation-Pro\Assignments\Lab_12_Windows_Registry_System_Configura_20261214_180431_files
+[2026-12-14 18:04:54] [PID:8556] [INFO] ---- Task 1: Open Registry Editor ----
+[2026-12-14 18:04:54] [PID:8556] [INFO] Asking AI for the observation of Task 1: Open Registry Editor
+[2026-12-14 18:07:37] [PID:8556] [INFO] ---- Task 2: View Registry Hives ----
+[2026-12-14 18:07:37] [PID:8556] [OS] Running: Get-PSDrive
+[2026-12-14 18:07:44] [PID:8556] [OS] Capturing screenshot for: Get-PSDrive
+[2026-12-14 18:07:49] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:07:51] [PID:8556] [INFO] Asking AI for the observation of Task 2: View Registry Hives
+[2026-12-14 18:08:42] [PID:8556] [INFO] ---- Task 3: Display Registry Keys ----
+[2026-12-14 18:08:42] [PID:8556] [OS] Running: Get-ChildItem HKCU:\Software
+[2026-12-14 18:08:44] [PID:8556] [OS] Capturing screenshot for: Get-ChildItem HKCU:\Software
+[2026-12-14 18:08:45] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:08:46] [PID:8556] [OS] Running: Get-ChildItem HKCU:\Software | Select-Object -First 10
+[2026-12-14 18:08:46] [PID:8556] [OS] Capturing screenshot for: Get-ChildItem HKCU:\Software | Select-Object -First 10
+[2026-12-14 18:08:48] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:08:48] [PID:8556] [INFO] Asking AI for the observation of Task 3: Display Registry Keys
+[2026-12-14 18:10:30] [PID:8556] [INFO] ---- Task 4: View Installed Software ----
+[2026-12-14 18:10:30] [PID:8556] [OS] Running: Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*
+[2026-12-14 18:10:31] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*
+[2026-12-14 18:10:33] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:10:33] [PID:8556] [OS] Running: Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName
+[2026-12-14 18:10:34] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName
+[2026-12-14 18:10:35] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:10:35] [PID:8556] [INFO] Asking AI for the observation of Task 4: View Installed Software
+[2026-12-14 18:12:15] [PID:8556] [INFO] Asking AI: Why might an administrator need this information?
+[2026-12-14 18:13:08] [PID:8556] [INFO] ---- Task 5: View Startup Registry Entries ----
+[2026-12-14 18:13:08] [PID:8556] [OS] Running: Get-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
+[2026-12-14 18:13:09] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
+[2026-12-14 18:13:10] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:13:10] [PID:8556] [OS] Running: Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Run
+[2026-12-14 18:13:11] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Run
+[2026-12-14 18:13:12] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:13:12] [PID:8556] [INFO] Asking AI for the observation of Task 5: View Startup Registry Entries
+[2026-12-14 18:14:12] [PID:8556] [INFO] Asking AI: Which startup programs appear necessary? Which could affect performance?
+[2026-12-14 18:14:50] [PID:8556] [INFO] ---- Task 6: Read a Specific Registry Value ----
+[2026-12-14 18:14:50] [PID:8556] [OS] Running: Get-ItemProperty "HKCU:\Control Panel\Desktop"
+[2026-12-14 18:14:51] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty "HKCU:\Control Panel\Desktop"
+[2026-12-14 18:14:52] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:14:52] [PID:8556] [INFO] Asking AI for the observation of Task 6: Read a Specific Registry Value
+[2026-12-14 18:15:58] [PID:8556] [INFO] ---- Task 7: Export Registry Key ----
+[2026-12-14 18:15:58] [PID:8556] [OS] Running: reg export HKCU\Software "C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-v2\OS-Assignment-Automation-Pro\Assignments\Lab_12_Windows_Registry_System_Configura_20261214_180431_files\RegistryBackup.reg" /y
+[2026-12-14 18:16:01] [PID:8556] [OS] Capturing screenshot for: reg export HKCU\Software "C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-v2\OS-Assignment-Automation-Pro\Assignments\Lab_12_Windows_Registry_System_Configura_20261214_180431_files\RegistryBackup.reg" /y
+[2026-12-14 18:16:20] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:16:20] [PID:8556] [INFO] Asking AI for the observation of Task 7: Export Registry Key
+[2026-12-14 18:16:54] [PID:8556] [INFO] Asking AI: Why is backup important prior to modification?
+[2026-12-14 18:17:32] [PID:8556] [INFO] ---- Task 8: Collect System Information from Registry ----
+[2026-12-14 18:17:32] [PID:8556] [OS] Running: Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion"
+[2026-12-14 18:17:33] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion"
+[2026-12-14 18:17:34] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:17:34] [PID:8556] [OS] Running: Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion" | Select ProductName,CurrentBuild
+[2026-12-14 18:17:35] [PID:8556] [OS] Capturing screenshot for: Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion" | Select ProductName,CurrentBuild
+[2026-12-14 18:17:36] [PID:8556] [WARN] Real screen capture failed; drawing the captured output as an image instead.
+[2026-12-14 18:17:36] [PID:8556] [INFO] Asking AI for the observation of Task 8: Collect System Information from Registry
+[2026-12-14 18:18:41] [PID:8556] [OS] Spawning child process (python.exe) to render docx document...
+[2026-12-14 18:18:44] [PID:8556] [OK] Completed lab report: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-v2\OS-Assignment-Automation-Pro\Assignments\Lab_12_Windows_Registry_System_Configuration_Management_20261214_181841.docx
+[2026-12-14 18:18:44] [PID:8556] [OK] Evidence (screenshots, command outputs, registry backup) is in: C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-v2\OS-Assignment-Automation-Pro\Assignments\Lab_12_Windows_Registry_System_Configura_20261214_180431_files
+[2026-12-14 18:36:11] [PID:14240] [OS] Spawning child Python process to read the lab manual...
+[2026-12-14 18:36:13] [PID:14240] [WARN] No 'Task N:' sections found in C:\Users\lenovo\Downloads\OS-Assignment-Automation-Pro-v2\OS-Assignment-Automation-Pro\Labs\Mid Exam - OS Lab.docx

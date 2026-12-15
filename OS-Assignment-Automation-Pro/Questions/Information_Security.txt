@@ -1,0 +1,2 @@
+1. What is the CIA triad in information security, and why is each component critical?
+2. Compare symmetric and asymmetric encryption with real-world examples.

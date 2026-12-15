@@ -1,0 +1,917 @@
+﻿
+
+DisplayName          : ClipShlip 1.4.0
+UninstallString      : "C:\Program Files\ClipShlip\Uninstall ClipShlip.exe" /allusers
+QuietUninstallString : "C:\Program Files\ClipShlip\Uninstall ClipShlip.exe" /allusers /S
+DisplayVersion       : 1.4.0
+DisplayIcon          : C:\Program Files\ClipShlip\ClipShlip.exe,0
+Publisher            : Ai-Haris
+Comments             : ClipShlip - cross-platform desktop video app for Urdu, Hindi and Roman-Urdu captions
+NoModify             : 1
+NoRepair             : 1
+EstimatedSize        : 652898
+PSPath               : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\
+                       Uninstall\02b2794a-5705-5211-9eec-dc35d22faf3a
+PSParentPath         : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\
+                       Uninstall
+PSChildName          : 02b2794a-5705-5211-9eec-dc35d22faf3a
+PSDrive              : HKLM
+PSProvider           : Microsoft.PowerShell.Core\Registry
+
+DisplayName          : 7-Zip 26.06 (x64)
+DisplayVersion       : 26.06
+DisplayIcon          : C:\Program Files\7-Zip\7zFM.exe
+InstallLocation      : C:\Program Files\7-Zip\
+UninstallString      : "C:\Program Files\7-Zip\Uninstall.exe"
+QuietUninstallString : "C:\Program Files\7-Zip\Uninstall.exe" /S
+NoModify             : 1
+NoRepair             : 1
+EstimatedSize        : 5761
+VersionMajor         : 26
+VersionMinor         : 6
+Publisher            : Igor Pavlov
+PSPath               : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\
+                       Uninstall\7-Zip
+PSParentPath         : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\
+                       Uninstall
+PSChildName          : 7-Zip
+PSDrive              : HKLM
+PSProvider           : Microsoft.PowerShell.Core\Registry
+
+SystemComponent : 1
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall\Connection Manager
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall
+PSChildName     : Connection Manager
+PSDrive         : HKLM
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+Inno Setup: Setup Version                       : 7.1.0
+Inno Setup: App Path                            : C:\Program Files\Git
+InstallLocation                                 : C:\Program Files\Git\
+Inno Setup: Icon Group                          : Git
+Inno Setup: User                                : Lenovo
+Inno Setup: Setup Type                          : default
+Inno Setup: Selected Components                 : ext,ext\shellhere,ext\guihere,gitlfs,assoc,assoc_sh,scalar
+Inno Setup: Deselected Components               : icons,icons\desktop,autoupdate,windowsterminal
+Inno Setup: Language                            : default
+DisplayName                                     : Git
+DisplayIcon                                     : C:\Program Files\Git\ucrt64\share\git\git-for-windows.ico
+UninstallString                                 : "C:\Program Files\Git\unins000.exe"
+QuietUninstallString                            : "C:\Program Files\Git\unins000.exe" /SILENT
+DisplayVersion                                  : 2.56.1
+Publisher                                       : The Git Development Community
+URLInfoAbout                                    : https://gitforwindows.org/
+HelpLink                                        : https://gitforwindows.org/contact
+NoModify                                        : 1
+NoRepair                                        : 1
+InstallDate                                     : 20261126
+MajorVersion                                    : 2
+MinorVersion                                    : 56
+VersionMajor                                    : 2
+VersionMinor                                    : 56
+EstimatedSize                                   : 350567
+Inno Setup CodeFile: Editor Option              : VIM
+Inno Setup CodeFile: Default Branch Option      :  
+Inno Setup CodeFile: Path Option                : Cmd
+Inno Setup CodeFile: SSH Option                 : OpenSSH
+Inno Setup CodeFile: Tortoise Option            : false
+Inno Setup CodeFile: CURL Option                : WinSSL
+Inno Setup CodeFile: CRLF Option                : CRLFAlways
+Inno Setup CodeFile: Bash Terminal Option       : MinTTY
+Inno Setup CodeFile: Git Pull Behavior Option   : Merge
+Inno Setup CodeFile: Use Credential Manager     : Enabled
+Inno Setup CodeFile: Performance Tweaks FSCache : Enabled
+Inno Setup CodeFile: Enable Symlinks            : Disabled
+Inno Setup CodeFile: Enable FSMonitor           : Disabled
+PSPath                                          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Micros
+                                                  oft\Windows\CurrentVersion\Uninstall\Git_is1
+PSParentPath                                    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Micros
+                                                  oft\Windows\CurrentVersion\Uninstall
+PSChildName                                     : Git_is1
+PSDrive                                         : HKLM
+PSProvider                                      : Microsoft.PowerShell.Core\Registry
+
+DisplayIcon           : C:\Windows\System32\mstsc.exe
+DisplayName_Localized : @C:\Windows\System32\mstsc.exe,-4000
+InstallLocation       : C:\Windows\System32\
+NoModify              : 1
+Publisher             : Microsoft Corporation
+UninstallString       : "C:\Windows\System32\mstsc.exe" /uninstall
+PSPath                : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion
+                        \Uninstall\mstsc-4b0a31aa-df6a-4307-9b47-d5cc50009643
+PSParentPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion
+                        \Uninstall
+PSChildName           : mstsc-4b0a31aa-df6a-4307-9b47-d5cc50009643
+PSDrive               : HKLM
+PSProvider            : Microsoft.PowerShell.Core\Registry
+
+UninstallString     : "C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe" scenario=install 
+                      scenariosubtype=ARP sourcetype=None productstoremove=O365HomePremRetail.16_en-us_x-none 
+                      culture=en-us version.16=16.0
+ModifyPath          : "C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe" scenario=repair 
+                      platform=x64 culture=en-us
+NoRepair            : 0
+NoRemove            : 0
+NoModify            : 0
+DisplayIcon         : C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe
+DisplayName         : Microsoft 365 - en-us
+DisplayVersion      : 16.0.20625.20206
+Publisher           : Microsoft Corporation
+InstallLocation     : C:\Program Files\Microsoft Office
+ClickToRunComponent : 1
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\O365HomePremRetail - en-us
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : O365HomePremRetail - en-us
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+DisplayName     : Photos
+DisplayIcon     : "C:\Program Files\Microsoft OneDrive\OneDrive.App.exe",1
+DisplayVersion  : 26.213.1101.0009
+HelpLink        : https://go.microsoft.com/fwlink/?LinkID=215117
+Publisher       : Microsoft Corporation
+UninstallString : "C:\Program Files\Microsoft OneDrive\26.213.1101.0009\OneDriveSetup.exe"  /uninstall  
+                  /partialodphotosremoval  /allusers 
+UrlUpdateInfo   : https://go.microsoft.com/fwlink/?LinkID=223554
+EstimatedSize   : 613779
+NoRepair        : 1
+NoModify        : 1
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall\ODPhotosOneDriveSetup.exe
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall
+PSChildName     : ODPhotosOneDriveSetup.exe
+PSDrive         : HKLM
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+DisplayName     : Microsoft OneDrive
+DisplayIcon     : C:\Program Files\Microsoft OneDrive\26.213.1101.0009\OneDriveSetup.exe,-101
+DisplayVersion  : 26.213.1101.0009
+HelpLink        : https://go.microsoft.com/fwlink/?LinkID=215117
+Publisher       : Microsoft Corporation
+UninstallString : "C:\Program Files\Microsoft OneDrive\26.213.1101.0009\OneDriveSetup.exe"  /uninstall  /removeonedrive 
+                   /allusers 
+UrlUpdateInfo   : https://go.microsoft.com/fwlink/?LinkID=223554
+EstimatedSize   : 613779
+NoRepair        : 1
+NoModify        : 1
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall\OneDriveSetup.exe
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall
+PSChildName     : OneDriveSetup.exe
+PSDrive         : HKLM
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+UninstallString     : "C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe" scenario=install 
+                      scenariosubtype=ARP sourcetype=None productstoremove=ProPlus2024Retail.16_en-us_x-none 
+                      culture=en-us version.16=16.0
+ModifyPath          : "C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe" scenario=repair 
+                      platform=x64 culture=en-us
+NoRepair            : 0
+NoRemove            : 0
+NoModify            : 0
+DisplayIcon         : C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe
+DisplayName         : Microsoft Office Professional Plus 2024 - en-us
+DisplayVersion      : 16.0.20625.20206
+Publisher           : Microsoft Corporation
+InstallLocation     : C:\Program Files\Microsoft Office
+ClickToRunComponent : 1
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\ProPlus2024Retail - en-us
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : ProPlus2024Retail - en-us
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+Inno Setup: Setup Version    : 6.6.1
+Inno Setup: App Path         : C:\Program Files\Proton\VPN
+InstallLocation              : C:\Program Files\Proton\VPN\
+Inno Setup: Icon Group       : Proton
+Inno Setup: User             : Lenovo
+Inno Setup: Selected Tasks   : desktopicon
+Inno Setup: Deselected Tasks : 
+Inno Setup: Language         : en_US
+DisplayName                  : Proton VPN
+DisplayIcon                  : C:\Program Files\Proton\VPN\ProtonVPN.Launcher.exe
+UninstallString              : "C:\Program Files\Proton\VPN\unins000.exe"
+QuietUninstallString         : "C:\Program Files\Proton\VPN\unins000.exe" /SILENT
+DisplayVersion               : 5.1.9
+Publisher                    : Proton AG
+NoModify                     : 1
+NoRepair                     : 1
+InstallDate                  : 20261124
+MajorVersion                 : 5
+MinorVersion                 : 1
+VersionMajor                 : 5
+VersionMinor                 : 1
+EstimatedSize                : 389511
+PSPath                       : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\Current
+                               Version\Uninstall\Proton VPN_is1
+PSParentPath                 : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\Current
+                               Version\Uninstall
+PSChildName                  : Proton VPN_is1
+PSDrive                      : HKLM
+PSProvider                   : Microsoft.PowerShell.Core\Registry
+
+DisplayName                         : VLC media player
+UninstallString                     : C:\Program Files\VideoLAN\VLC\uninstall.exe
+InstallLocation                     : C:\Program Files\VideoLAN\VLC
+DisplayIcon                         : C:\Program Files\VideoLAN\VLC\vlc.exe
+DisplayVersion                      : 2.2.6
+URLInfoAbout                        : http://www.videolan.org/
+Publisher                           : VideoLAN
+VersionMajor                        : 2
+VersionMinor                        : 2
+MementoSectionUsed                  : 
+MementoSection_SEC01                : 1
+MementoSection_SEC02a               : 1
+MementoSection_SEC02b               : 1
+MementoSection_SEC03                : 1
+MementoSection_SEC04                : 1
+MementoSection_SEC05                : 1
+MementoSection_SEC_EXT_Audio_.3ga   : 1
+MementoSection_SEC_EXT_Audio_.669   : 1
+MementoSection_SEC_EXT_Audio_.a52   : 1
+MementoSection_SEC_EXT_Audio_.aac   : 1
+MementoSection_SEC_EXT_Audio_.ac3   : 1
+MementoSection_SEC_EXT_Audio_.adt   : 1
+MementoSection_SEC_EXT_Audio_.adts  : 1
+MementoSection_SEC_EXT_Audio_.aif   : 1
+MementoSection_SEC_EXT_Audio_.aifc  : 1
+MementoSection_SEC_EXT_Audio_.aiff  : 1
+MementoSection_SEC_EXT_Audio_.au    : 1
+MementoSection_SEC_EXT_Audio_.amr   : 1
+MementoSection_SEC_EXT_Audio_.aob   : 1
+MementoSection_SEC_EXT_Audio_.ape   : 1
+MementoSection_SEC_EXT_Audio_.caf   : 1
+MementoSection_SEC_EXT_Audio_.cda   : 1
+MementoSection_SEC_EXT_Audio_.dts   : 1
+MementoSection_SEC_EXT_Audio_.flac  : 1
+MementoSection_SEC_EXT_Audio_.it    : 1
+MementoSection_SEC_EXT_Audio_.m4a   : 1
+MementoSection_SEC_EXT_Audio_.m4p   : 1
+MementoSection_SEC_EXT_Audio_.mid   : 1
+MementoSection_SEC_EXT_Audio_.mka   : 1
+MementoSection_SEC_EXT_Audio_.mlp   : 1
+MementoSection_SEC_EXT_Audio_.mod   : 1
+MementoSection_SEC_EXT_Audio_.mp1   : 1
+MementoSection_SEC_EXT_Audio_.mp2   : 1
+MementoSection_SEC_EXT_Audio_.mp3   : 1
+MementoSection_SEC_EXT_Audio_.mpc   : 1
+MementoSection_SEC_EXT_Audio_.mpga  : 1
+MementoSection_SEC_EXT_Audio_.oga   : 1
+MementoSection_SEC_EXT_Audio_.oma   : 1
+MementoSection_SEC_EXT_Audio_.opus  : 1
+MementoSection_SEC_EXT_Audio_.qcp   : 1
+MementoSection_SEC_EXT_Audio_.ra    : 1
+MementoSection_SEC_EXT_Audio_.rmi   : 1
+MementoSection_SEC_EXT_Audio_.snd   : 1
+MementoSection_SEC_EXT_Audio_.s3m   : 1
+MementoSection_SEC_EXT_Audio_.spx   : 1
+MementoSection_SEC_EXT_Audio_.tta   : 1
+MementoSection_SEC_EXT_Audio_.voc   : 1
+MementoSection_SEC_EXT_Audio_.vqf   : 1
+MementoSection_SEC_EXT_Audio_.w64   : 1
+MementoSection_SEC_EXT_Audio_.wav   : 1
+MementoSection_SEC_EXT_Audio_.wma   : 1
+MementoSection_SEC_EXT_Audio_.wv    : 1
+MementoSection_SEC_EXT_Audio_.xa    : 1
+MementoSection_SEC_EXT_Audio_.xm    : 1
+MementoSection_SEC_EXT_Video_.3g2   : 1
+MementoSection_SEC_EXT_Video_.3gp   : 1
+MementoSection_SEC_EXT_Video_.3gp2  : 1
+MementoSection_SEC_EXT_Video_.3gpp  : 1
+MementoSection_SEC_EXT_Video_.amv   : 1
+MementoSection_SEC_EXT_Video_.asf   : 1
+MementoSection_SEC_EXT_Video_.avi   : 1
+MementoSection_SEC_EXT_Video_.bik   : 1
+MementoSection_SEC_EXT_Video_.divx  : 1
+MementoSection_SEC_EXT_Video_.drc   : 1
+MementoSection_SEC_EXT_Video_.dv    : 1
+MementoSection_SEC_EXT_Video_.f4v   : 1
+MementoSection_SEC_EXT_Video_.flv   : 1
+MementoSection_SEC_EXT_Video_.gvi   : 1
+MementoSection_SEC_EXT_Video_.gxf   : 1
+MementoSection_SEC_EXT_Video_.m1v   : 1
+MementoSection_SEC_EXT_Video_.m2t   : 1
+MementoSection_SEC_EXT_Video_.m2v   : 1
+MementoSection_SEC_EXT_Video_.m2ts  : 1
+MementoSection_SEC_EXT_Video_.m4v   : 1
+MementoSection_SEC_EXT_Video_.mkv   : 1
+MementoSection_SEC_EXT_Video_.mov   : 1
+MementoSection_SEC_EXT_Video_.mp2v  : 1
+MementoSection_SEC_EXT_Video_.mp4   : 1
+MementoSection_SEC_EXT_Video_.mp4v  : 1
+MementoSection_SEC_EXT_Video_.mpa   : 1
+MementoSection_SEC_EXT_Video_.mpe   : 1
+MementoSection_SEC_EXT_Video_.mpeg  : 1
+MementoSection_SEC_EXT_Video_.mpeg1 : 1
+MementoSection_SEC_EXT_Video_.mpeg2 : 1
+MementoSection_SEC_EXT_Video_.mpeg4 : 1
+MementoSection_SEC_EXT_Video_.mpg   : 1
+MementoSection_SEC_EXT_Video_.mpv2  : 1
+MementoSection_SEC_EXT_Video_.mts   : 1
+MementoSection_SEC_EXT_Video_.mtv   : 1
+MementoSection_SEC_EXT_Video_.mxf   : 1
+MementoSection_SEC_EXT_Video_.nsv   : 1
+MementoSection_SEC_EXT_Video_.nuv   : 1
+MementoSection_SEC_EXT_Video_.ogg   : 1
+MementoSection_SEC_EXT_Video_.ogm   : 1
+MementoSection_SEC_EXT_Video_.ogx   : 1
+MementoSection_SEC_EXT_Video_.ogv   : 1
+MementoSection_SEC_EXT_Video_.rec   : 1
+MementoSection_SEC_EXT_Video_.rm    : 1
+MementoSection_SEC_EXT_Video_.rmvb  : 1
+MementoSection_SEC_EXT_Video_.rpl   : 1
+MementoSection_SEC_EXT_Video_.thp   : 1
+MementoSection_SEC_EXT_Video_.tod   : 1
+MementoSection_SEC_EXT_Video_.ts    : 1
+MementoSection_SEC_EXT_Video_.tts   : 1
+MementoSection_SEC_EXT_Video_.vob   : 1
+MementoSection_SEC_EXT_Video_.vro   : 1
+MementoSection_SEC_EXT_Video_.webm  : 1
+MementoSection_SEC_EXT_Video_.wmv   : 1
+MementoSection_SEC_EXT_Video_.xesc  : 1
+MementoSection_SEC_EXT_Other_.asx   : 1
+MementoSection_SEC_EXT_Other_.b4s   : 1
+MementoSection_SEC_EXT_Other_.cue   : 1
+MementoSection_SEC_EXT_Other_.ifo   : 1
+MementoSection_SEC_EXT_Other_.m3u   : 1
+MementoSection_SEC_EXT_Other_.m3u8  : 1
+MementoSection_SEC_EXT_Other_.pls   : 1
+MementoSection_SEC_EXT_Other_.ram   : 1
+MementoSection_SEC_EXT_Other_.sdp   : 1
+MementoSection_SEC_EXT_Other_.vlc   : 1
+MementoSection_SEC_EXT_Other_.wvx   : 1
+MementoSection_SEC_EXT_Other_.xspf  : 1
+MementoSection_SEC_EXT_SKIN_.vlt    : 0
+MementoSection_SEC_EXT_SKIN_.wsz    : 0
+MementoSection_SEC07                : 1
+MementoSection_SEC08                : 0
+PSPath                              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\
+                                      CurrentVersion\Uninstall\VLC media player
+PSParentPath                        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\
+                                      CurrentVersion\Uninstall
+PSChildName                         : VLC media player
+PSDrive                             : HKLM
+PSProvider                          : Microsoft.PowerShell.Core\Registry
+
+NoRemove     : 1
+PSPath       : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstal
+               l\WIC
+PSParentPath : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstal
+               l
+PSChildName  : WIC
+PSDrive      : HKLM
+PSProvider   : Microsoft.PowerShell.Core\Registry
+
+DisplayName     : WinRAR 5.80 (64-bit)
+DisplayVersion  : 5.80.0
+VersionMajor    : 5
+VersionMinor    : 80
+UninstallString : C:\Program Files\WinRAR\uninstall.exe
+DisplayIcon     : C:\Program Files\WinRAR\WinRAR.exe
+InstallLocation : C:\Program Files\WinRAR\
+NoModify        : 1
+NoRepair        : 1
+Language        : 0
+Publisher       : win.rar GmbH
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall\WinRAR archiver
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall
+PSChildName     : WinRAR archiver
+PSDrive         : HKLM
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{0158093D-F809-455B-9429-6D16A4B5D118}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{0158093D-F809-455B-9429-6D16A4B5D118}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 2396
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{0158093D-F809-455B-9429-6D16A4B5D118}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Executables (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{0158093D-F809-455B-9429-6D16A4B5D118}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {0158093D-F809-455B-9429-6D16A4B5D118}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{01F171AF-1F21-435E-BEE4-FCC4360C896C}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{01F171AF-1F21-435E-BEE4-FCC4360C896C}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 32124
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{01F171AF-1F21-435E-BEE4-FCC4360C896C}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Test Suite (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{01F171AF-1F21-435E-BEE4-FCC4360C896C}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {01F171AF-1F21-435E-BEE4-FCC4360C896C}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{18DF3488-2245-432B-A023-3AA05C2A00C8}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{18DF3488-2245-432B-A023-3AA05C2A00C8}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 56796
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{18DF3488-2245-432B-A023-3AA05C2A00C8}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Documentation (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{18DF3488-2245-432B-A023-3AA05C2A00C8}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {18DF3488-2245-432B-A023-3AA05C2A00C8}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+DisplayName     : Microsoft Windows Application Compatibility Fix Database
+UninstallString : C:\Windows\system32\sdbinst.exe -u 
+                  "C:\Windows\AppPatch\CustomSDB\{22221111-1111-1111-1111-111111111111}.sdb"
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall\{22221111-1111-1111-1111-111111111111}.sdb
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Unins
+                  tall
+PSChildName     : {22221111-1111-1111-1111-111111111111}.sdb
+PSDrive         : HKLM
+PSProvider      : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{4A285122-D2B5-4C35-A279-CE9BD2CA15A0}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{4A285122-D2B5-4C35-A279-CE9BD2CA15A0}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 52
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{4A285122-D2B5-4C35-A279-CE9BD2CA15A0}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Add to Path (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{4A285122-D2B5-4C35-A279-CE9BD2CA15A0}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {4A285122-D2B5-4C35-A279-CE9BD2CA15A0}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 14.51.36247
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261124
+InstallLocation     : 
+InstallSource       : C:\ProgramData\Package 
+                      Cache\{6FA797CF-6B76-4B6D-87EE-768F92008720}v14.51.36247\packages\vcRuntimeAdditional_amd64\
+ModifyPath          : MsiExec.exe /I{6FA797CF-6B76-4B6D-87EE-768F92008720}
+Publisher           : Microsoft Corporation
+Readme              : 
+Size                : 
+EstimatedSize       : 11756
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{6FA797CF-6B76-4B6D-87EE-768F92008720}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 14
+VersionMinor        : 51
+WindowsInstaller    : 1
+Version             : 238259607
+Language            : 1033
+DisplayName         : Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{6FA797CF-6B76-4B6D-87EE-768F92008720}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {6FA797CF-6B76-4B6D-87EE-768F92008720}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{75485683-EF03-41E6-BF21-D1491694548C}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{75485683-EF03-41E6-BF21-D1491694548C}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 15800
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{75485683-EF03-41E6-BF21-D1491694548C}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Tcl/Tk Support (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{75485683-EF03-41E6-BF21-D1491694548C}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {75485683-EF03-41E6-BF21-D1491694548C}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 26.13.1
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261125
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\Downloads\
+ModifyPath          : MsiExec.exe /I{7989E57E-52F7-45BE-9D87-E0C4C372752D}
+Publisher           : Node.js Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 113889
+UninstallString     : MsiExec.exe /I{7989E57E-52F7-45BE-9D87-E0C4C372752D}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 26
+VersionMinor        : 13
+WindowsInstaller    : 1
+Version             : 437059585
+Language            : 1033
+DisplayName         : Node.js
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{7989E57E-52F7-45BE-9D87-E0C4C372752D}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {7989E57E-52F7-45BE-9D87-E0C4C372752D}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 16.0.20527.20112
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261030
+InstallLocation     : 
+InstallSource       : c:\program files\microsoft office\root\integration\
+ModifyPath          : MsiExec.exe /X{90160000-008C-0000-1000-0000000FF1CE}
+NoModify            : 1
+Publisher           : Microsoft Corporation
+Readme              : 
+Size                : 
+EstimatedSize       : 31880
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /X{90160000-008C-0000-1000-0000000FF1CE}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 16
+VersionMinor        : 0
+WindowsInstaller    : 1
+Version             : 268455983
+Language            : 0
+DisplayName         : Office 16 Click-to-Run Extensibility Component
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{90160000-008C-0000-1000-0000000FF1CE}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {90160000-008C-0000-1000-0000000FF1CE}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 14.51.36247
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261124
+InstallLocation     : 
+InstallSource       : C:\ProgramData\Package 
+                      Cache\{931A2CF0-2404-45EA-82F5-345735AE6A90}v14.51.36247\packages\vcRuntimeMinimum_amd64\
+ModifyPath          : MsiExec.exe /I{931A2CF0-2404-45EA-82F5-345735AE6A90}
+Publisher           : Microsoft Corporation
+Readme              : 
+Size                : 
+EstimatedSize       : 2600
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{931A2CF0-2404-45EA-82F5-345735AE6A90}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 14
+VersionMinor        : 51
+WindowsInstaller    : 1
+Version             : 238259607
+Language            : 1033
+DisplayName         : Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{931A2CF0-2404-45EA-82F5-345735AE6A90}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {931A2CF0-2404-45EA-82F5-345735AE6A90}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 158.0.8127.109
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261211
+InstallLocation     : 
+InstallSource       : D:\
+ModifyPath          : MsiExec.exe /X{97466CBF-3317-36FC-BC77-CF240B7DA61B}
+NoModify            : 1
+Publisher           : Google LLC
+Readme              : 
+Size                : 
+EstimatedSize       : 533206
+UninstallString     : MsiExec.exe /X{97466CBF-3317-36FC-BC77-CF240B7DA61B}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 154
+VersionMinor        : 0
+WindowsInstaller    : 1
+Version             : 2583699301
+Language            : 1033
+DisplayName         : Google Chrome
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{97466CBF-3317-36FC-BC77-CF240B7DA61B}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {97466CBF-3317-36FC-BC77-CF240B7DA61B}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{9D09C9EF-A57C-422A-B79A-CC922079653A}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{9D09C9EF-A57C-422A-B79A-CC922079653A}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 6840
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{9D09C9EF-A57C-422A-B79A-CC922079653A}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Core Interpreter (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{9D09C9EF-A57C-422A-B79A-CC922079653A}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {9D09C9EF-A57C-422A-B79A-CC922079653A}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{CD0A1663-DC2D-41BD-89AF-E1089E841822}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{CD0A1663-DC2D-41BD-89AF-E1089E841822}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 288
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{CD0A1663-DC2D-41BD-89AF-E1089E841822}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 pip Bootstrap (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{CD0A1663-DC2D-41BD-89AF-E1089E841822}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {CD0A1663-DC2D-41BD-89AF-E1089E841822}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 7.2.22
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261211
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Temp\yb7o4derft989t7bkyfre9as\
+ModifyPath          : MsiExec.exe /I{D726D65F-25B7-436D-85D5-41310BA0E8EA}
+Publisher           : Oracle and/or its affiliates
+Readme              : 
+Size                : 
+EstimatedSize       : 242107
+UninstallString     : MsiExec.exe /I{D726D65F-25B7-436D-85D5-41310BA0E8EA}
+URLInfoAbout        : http://www.virtualbox.org
+URLUpdateInfo       : http://www.virtualbox.org
+VersionMajor        : 7
+VersionMinor        : 2
+WindowsInstaller    : 1
+Version             : 117571606
+Language            : 1033
+DisplayName         : Oracle VirtualBox 7.2.22
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{D726D65F-25B7-436D-85D5-41310BA0E8EA}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {D726D65F-25B7-436D-85D5-41310BA0E8EA}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{DE12B597-D4BF-4B1B-BF5F-C5CE41AFBDFC}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{DE12B597-D4BF-4B1B-BF5F-C5CE41AFBDFC}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 24272
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{DE12B597-D4BF-4B1B-BF5F-C5CE41AFBDFC}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Standard Library (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{DE12B597-D4BF-4B1B-BF5F-C5CE41AFBDFC}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {DE12B597-D4BF-4B1B-BF5F-C5CE41AFBDFC}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 3.12.10150.0
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261106
+InstallLocation     : 
+InstallSource       : C:\Users\lenovo\AppData\Local\Package Cache\{EF4A3D60-9A53-4697-A18D-D3353F8554E6}v3.12.10150.0\
+ModifyPath          : MsiExec.exe /I{EF4A3D60-9A53-4697-A18D-D3353F8554E6}
+Publisher           : Python Software Foundation
+Readme              : 
+Size                : 
+EstimatedSize       : 2196
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /I{EF4A3D60-9A53-4697-A18D-D3353F8554E6}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 3
+VersionMinor        : 12
+WindowsInstaller    : 1
+Version             : 51128230
+Language            : 1033
+DisplayName         : Python 3.12.10 Development Libraries (64-bit)
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{EF4A3D60-9A53-4697-A18D-D3353F8554E6}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {EF4A3D60-9A53-4697-A18D-D3353F8554E6}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry
+
+AuthorizedCDFPrefix : 
+Comments            : 
+Contact             : 
+DisplayVersion      : 0.8.8.90
+HelpLink            : 
+HelpTelephone       : 
+InstallDate         : 20261022
+InstallLocation     : C:\Program Files\Dolby\Dolby DAX2\
+InstallSource       : C:\Program Files (x86)\Realtek\Audio\DAX2\
+ModifyPath          : MsiExec.exe /X{FA0735B6-9E18-437A-A1CD-9152650FC52B}
+NoModify            : 1
+NoRepair            : 1
+Publisher           : Dolby Laboratories, Inc.
+Readme              : 
+Size                : 
+EstimatedSize       : 8481
+SystemComponent     : 1
+UninstallString     : MsiExec.exe /X{FA0735B6-9E18-437A-A1CD-9152650FC52B}
+URLInfoAbout        : 
+URLUpdateInfo       : 
+VersionMajor        : 0
+VersionMinor        : 8
+WindowsInstaller    : 1
+Version             : 524296
+Language            : 1033
+DisplayName         : Dolby Audio X2 Windows API SDK
+PSPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall\{FA0735B6-9E18-437A-A1CD-9152650FC52B}
+PSParentPath        : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\U
+                      ninstall
+PSChildName         : {FA0735B6-9E18-437A-A1CD-9152650FC52B}
+PSDrive             : HKLM
+PSProvider          : Microsoft.PowerShell.Core\Registry

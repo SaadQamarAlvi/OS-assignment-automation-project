@@ -1,8 +1,8 @@
-# ============================================================
+﻿# ============================================================
 # MULTI-USER & OS AUTOMATION ENGINE CONFIGURATION (config.txt)
 # ============================================================
 
-# 1. UNIVERSITY & STUDENT PROFILE (Customizable for any student)
+# 1. UNIVERSITY & STUDENT PROFILE
 UNIVERSITY_NAME=International Islamic University, Islamabad
 DEPARTMENT=Department of Information Technology
 LOGO_PATH=
@@ -13,7 +13,7 @@ INSTRUCTOR_NAME=Course Instructor
 
 # 2. AI ENGINE CONFIGURATION (Ollama, Gemini, or Auto)
 AI_PROVIDER=Ollama
-GEMINI_API_KEY="paste your key here"
+GEMINI_API_KEY=YOUR_GOOGLE_API_KEY_HERE
 GEMINI_MODEL=gemini-2.5-flash
 OLLAMA_URL=http://127.0.0.1:11434/api/generate
 OLLAMA_MODEL=qwen3.5:4b

@@ -1,0 +1,12 @@
+﻿
+Name           Used (GB)     Free (GB) Provider      Root                                                CurrentLocation
+----           ---------     --------- --------      ----                                                ---------------
+Alias                                  Alias                                                                            
+C                 173.20         64.30 FileSystem    C:\                                 ...OS-Assignment-Automation-Pro
+Cert                                   Certificate   \                                                                  
+Env                                    Environment                                                                      
+Function                               Function                                                                         
+HKCU                                   Registry      HKEY_CURRENT_USER                                                  
+HKLM                                   Registry      HKEY_LOCAL_MACHINE                                                 
+Variable                               Variable                                                                         
+WSMan                                  WSMan

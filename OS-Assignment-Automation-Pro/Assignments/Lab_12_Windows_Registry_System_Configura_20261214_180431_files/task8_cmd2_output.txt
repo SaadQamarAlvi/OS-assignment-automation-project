@@ -1,0 +1,4 @@
+﻿
+ProductName    CurrentBuild
+-----------    ------------
+Windows 10 Pro 26100
